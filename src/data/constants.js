@@ -1,4 +1,4 @@
-export const IMG = 'http://devidarshan.co/assets/images'
+export const IMG = '/images'
 
 export const NAV_LINKS = [
   { label: 'Home', to: '/' },

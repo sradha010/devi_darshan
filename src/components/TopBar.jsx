@@ -21,7 +21,7 @@ export default function TopBar() {
       </div>
       {/* Actions */}
       <div className="flex items-center gap-3">
-        <a href="http://bit.ly/DDM20_Reg" target="_blank" rel="noopener noreferrer"
+        <a href="https://bit.ly/DDM20_Reg" target="_blank" rel="noopener noreferrer"
            className="border border-gold/40 text-gold px-3 py-1 rounded font-semibold tracking-wider hover:bg-gold hover:text-primary transition-all duration-300">
           Kalash Booking
         </a>

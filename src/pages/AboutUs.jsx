@@ -70,7 +70,7 @@ export default function AboutUs() {
               <motion.div variants={fadeUp} className="bg-primary-mid rounded-2xl p-8 mb-7">
                 <h3 className="display-font text-gold text-xl mb-5 text-center">Video</h3>
                 <div className="relative max-w-2xl mx-auto cursor-pointer rounded-xl overflow-hidden group"
-                  onClick={() => window.open('http://devidarshan.co/assets/images/video/sample_video.mp4', '_blank')}>
+                  onClick={() => window.open('https://devidarshan.co/assets/images/video/sample_video.mp4', '_blank')}>
                   <div className="w-full h-72 bg-gradient-to-br from-primary to-[#1a0f00] flex items-center justify-center text-gold/25 text-[5rem] font-[serif]">ॐ</div>
                   <div className="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-black/20 transition-colors">
                     <div className="w-16 h-16 rounded-full bg-grad-gold flex items-center justify-center text-primary shadow-gold group-hover:scale-110 transition-transform duration-300 pl-1">

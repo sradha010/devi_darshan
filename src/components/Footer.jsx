@@ -95,7 +95,7 @@ export default function Footer() {
 
         <div className="pt-5 text-center text-white/30 text-xs">
           © 2025{' '}
-          <a href="http://devidarshan.co/" className="text-gold hover:text-accent transition-colors">
+          <a href="https://devidarshan.co/" className="text-gold hover:text-accent transition-colors">
             Devi-Darshan Vaishno Dham
           </a>
           , All Rights Reserved.
